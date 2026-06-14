@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#05111f;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:500px;
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,255,255,0.2);
+}
+
+h1{
+    color:#00cfff;
+    letter-spacing:3px;
+}
+
+.subtitle{
+    margin-bottom:20px;
+    color:#bbb;
+}
+
+.stopwatch{
+    font-size:3rem;
+    margin:25px 0;
+    font-weight:bold;
+    color:#00d4ff;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+#startBtn{
+    background:#00cfff;
+}
+
+#pauseBtn{
+    background:#ff9800;
+}
+
+#resetBtn{
+    background:#f44336;
+    color:white;
+}
+
+#lapBtn{
+    background:#4caf50;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.laps{
+    margin-top:25px;
+    text-align:left;
+}
+
+.laps h3{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+#lapList{
+    max-height:200px;
+    overflow-y:auto;
+    list-style:none;
+}
+
+#lapList li{
+    padding:8px;
+    margin:5px 0;
+    background:rgba(255,255,255,0.08);
+    border-radius:8px;
+}
